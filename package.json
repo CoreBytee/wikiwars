@@ -1,0 +1,14 @@
+{
+	"name": "wikiwars",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"devDependencies": {
+		"@types/bun": "latest",
+		"typescript": "^5"
+	},
+	"workspaces": [
+		"src-backend",
+		"src-frontend"
+	]
+}

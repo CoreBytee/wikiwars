@@ -1,0 +1,8 @@
+{
+  "name": "src-backend",
+  "type": "module",
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}
