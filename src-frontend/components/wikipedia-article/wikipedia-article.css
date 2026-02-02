@@ -1,0 +1,16 @@
+.WikipediaArticle.content {
+	color: white;
+	font-family: sans-serif;
+
+	table,figure,.hatnote {
+		background-color: rgb(32, 33, 34);
+	}
+
+	figure {
+		float: right;
+	}
+
+	a[href] {
+		color: rgb(136, 163, 232)
+	}
+}
