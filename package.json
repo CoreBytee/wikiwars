@@ -1,7 +1,5 @@
 {
 	"name": "wikiwars",
-	"module": "index.ts",
-	"type": "module",
 	"private": true,
 	"devDependencies": {
 		"@biomejs/biome": "2.3.13",
@@ -14,6 +12,7 @@
 		"src-frontend"
 	],
 	"scripts": {
+		"dev": "bun run --watch src-backend/index.ts",
 		"lint": "bun run biome check --fix",
 		"knip": "bun run knip-bun"
 	}
