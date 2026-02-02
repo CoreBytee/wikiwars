@@ -4,11 +4,15 @@
 	"type": "module",
 	"private": true,
 	"devDependencies": {
+		"@biomejs/biome": "2.3.13",
 		"@types/bun": "latest",
 		"typescript": "^5"
 	},
 	"workspaces": [
 		"src-backend",
 		"src-frontend"
-	]
+	],
+	"scripts": {
+		"lint": "bun run biome check --fix"
+	}
 }
